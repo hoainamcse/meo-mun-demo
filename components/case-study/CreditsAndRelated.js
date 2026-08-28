@@ -4,7 +4,7 @@ import { credits, relatedProjects } from "./data";
 export function CreditsSection() {
   return (
     <section className={styles.credits} id="credits">
-      <h2 className={styles.reveal}>Ê-kíp</h2>
+      <h2 className={styles.reveal}>Đội ngũ</h2>
       <ul className={styles.reveal}>
         {credits.map(([role, name]) => (
           <li key={role}>

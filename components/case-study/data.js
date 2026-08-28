@@ -7,11 +7,8 @@ export const palette = [
 ];
 
 export const credits = [
-  ["Giám đốc sáng tạo", "Trọng Huỳnh"],
-  ["Thiết kế nhận diện", "Ngọc Lam"],
-  ["Minh hoạ", "Bảo Trân"],
-  ["Nội dung", "Hà My"],
-  ["Nhiếp ảnh", "Quang Đạt"],
+  ["Giám đốc sáng tạo", "Nam Hồ"],
+  ["Giám đốc kỹ thuật", "Thanh Cát"],
 ];
 
 export const relatedProjects = [
