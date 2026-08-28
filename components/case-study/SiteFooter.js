@@ -47,7 +47,7 @@ export default function SiteFooter() {
             <span>{copied ? "đã chép ✓" : "sao chép"}</span>
           </button>
           <p>+84 909 000 111</p>
-          <p>12 Trần Hưng Đạo, Đà Lạt</p>
+          <p>Trần Hưng Đạo, Đà Lạt</p>
         </div>
         <div>
           <h4>Theo dõi</h4>

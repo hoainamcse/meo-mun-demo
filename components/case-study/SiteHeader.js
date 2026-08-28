@@ -6,7 +6,7 @@ import styles from "../CaseStudy.module.css";
 const navigation = [
   ["#work", "Dự án"],
   ["#brief", "Giới thiệu"],
-  ["#credits", "Ê-kíp"],
+  ["#credits", "Đội ngũ"],
   ["#contact", "Liên hệ"],
 ];
 
@@ -63,9 +63,8 @@ export default function SiteHeader() {
 
   return (
     <header
-      className={`${styles.header} ${hidden && !menuOpen ? styles.hide : ""} ${
-        menuOpen ? styles.menuOpen : ""
-      }`}
+      className={`${styles.header} ${hidden && !menuOpen ? styles.hide : ""} ${menuOpen ? styles.menuOpen : ""
+        }`}
     >
       <a
         className={styles.logo}
